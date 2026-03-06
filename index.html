@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>NB MART | Raj Nagar Extension</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Poppins;
+}
+
+body{
+background:#f4f6fb;
+color:#333;
+}
+
+header{
+background:#0f5132;
+color:white;
+padding:18px;
+text-align:center;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:30px;
+background:white;
+padding:14px;
+box-shadow:0 3px 8px rgba(0,0,0,0.1);
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:600;
+}
+
+.hero{
+height:85vh;
+background:url("store.jpg") center/cover no-repeat;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+color:white;
+position:relative;
+}
+
+.hero::after{
+content:"";
+position:absolute;
+top:0;
+left:0;
+right:0;
+bottom:0;
+background:rgba(0,0,0,0.6);
+}
+
+.hero-content{
+position:relative;
+z-index:2;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.hero p{
+margin-top:10px;
+font-size:18px;
+}
+
+.btn{
+margin-top:20px;
+display:inline-block;
+background:#ff6a00;
+padding:12px 25px;
+color:white;
+border-radius:6px;
+text-decoration:none;
+}
+
+.section{
+padding:70px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:25px;
+}
+
+.card{
+background:white;
+padding:25px;
+border-radius:12px;
+text-align:center;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.gallery img{
+width:100%;
+border-radius:10px;
+}
+
+.review{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 3px 10px rgba(0,0,0,0.1);
+}
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.map iframe{
+width:100%;
+height:300px;
+border:0;
+border-radius:10px;
+}
+
+footer{
+background:#0f5132;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+.call-btn{
+position:fixed;
+bottom:25px;
+right:25px;
+background:#ff6a00;
+color:white;
+padding:16px 20px;
+border-radius:50px;
+text-decoration:none;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(0,0,0,0.3);
+}
+
+@media(max-width:768px){
+
+.hero h1{
+font-size:32px;
+}
+
+.contact{
+grid-template-columns:1fr;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>NB MART</h1>
+<p>Raj Nagar Extension • Ghaziabad</p>
+
+</header>
+
+<nav>
+
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#products">Categories</a>
+<a href="#gallery">Store</a>
+<a href="#reviews">Reviews</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section class="hero">
+
+<div class="hero-content">
+
+<h1>Welcome to NB MART</h1>
+
+<p>Your Nearby Daily Needs Store</p>
+
+<a class="btn" href="tel:8126737775">Call Now</a>
+
+</div>
+
+</section>
+
+<section class="section" id="about">
+
+<h2>About Our Store</h2>
+
+<p style="text-align:center;max-width:700px;margin:auto">
+
+NB MART is a trusted neighborhood store located in Raj Nagar Extension, Ghaziabad.  
+We provide groceries, garments, utensils, crockery, toys and daily essentials at affordable prices.
+
+</p>
+
+</section>
+
+<section class="section" id="products">
+
+<h2>Our Categories</h2>
+
+<div class="grid">
+
+<div class="card">🛒 Grocery</div>
+<div class="card">👕 Garments</div>
+<div class="card">🍽 Kitchen Utensils</div>
+<div class="card">🏺 Crockery</div>
+<div class="card">📚 Stationery</div>
+<div class="card">🧸 Toys</div>
+
+</div>
+
+</section>
+
+<section class="section" id="gallery">
+
+<h2>Store Gallery</h2>
+
+<div class="gallery">
+
+<img src="store.jpg">
+<img src="https://images.unsplash.com/photo-1604719312566-8912e9c8a213">
+<img src="https://images.unsplash.com/photo-1542838132-92c53300491e">
+
+</div>
+
+</section>
+
+<section class="section" id="reviews">
+
+<h2>Customer Reviews</h2>
+
+<div class="grid">
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐  
+<p>Very good store with all daily items available.</p>
+</div>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐  
+<p>Affordable prices and friendly staff.</p>
+</div>
+
+<div class="review">
+⭐ ⭐ ⭐ ⭐ ⭐  
+<p>Best nearby store for groceries and household items.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="contact">
+
+<h2>Visit Our Store</h2>
+
+<div class="contact">
+
+<div>
+
+<p>
+
+<strong>Address</strong><br><br>
+
+NB MART  
+Hum Tum Road  
+Near Niyala Green Apartment  
+Raj Nagar Extension Phase-2  
+Morta, Ghaziabad 201003
+
+</p>
+
+<br>
+
+<p>
+
+<strong>Phone</strong><br>
+081267 37775
+
+</p>
+
+<br>
+
+<p>
+
+<strong>Open</strong><br>
+Daily • Till 10 PM
+
+</p>
+
+</div>
+
+<div class="map">
+
+<iframe src="https://maps.google.com/maps?q=NB%20MART%20Ghaziabad&t=&z=15&ie=UTF8&iwloc=&output=embed"></iframe>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© NB MART • Raj Nagar Extension • Ghaziabad</p>
+
+</footer>
+
+<a class="call-btn" href="tel:8126737775">📞 Call</a>
+
+</body>
+</html>
